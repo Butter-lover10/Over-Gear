@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://cyry8uevmqwqb"]
+
+[ext_resource type="Texture2D" uid="uid://dh71f5sabv4vh" path="res://assets/gear hearts.png" id="1_x4jx1"]
+[ext_resource type="Script" uid="uid://dxtnenxrv0oyq" path="res://scripts/ui.gd" id="1_yev5y"]
+[ext_resource type="Script" uid="uid://efxuagcv6fj7" path="res://scripts/timer.gd" id="3_yev5y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m6e0p"]
+atlas = ExtResource("1_x4jx1")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27fn8"]
+atlas = ExtResource("1_x4jx1")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nltto"]
+atlas = ExtResource("1_x4jx1")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibotj"]
+atlas = ExtResource("1_x4jx1")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n5ude"]
+atlas = ExtResource("1_x4jx1")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_620fh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m6e0p")
+}],
+"loop": 1,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27fn8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nltto")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibotj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n5ude")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[node name="ui" type="Node2D" unique_id=994566348]
+script = ExtResource("1_yev5y")
+
+[node name="Panel" type="Panel" parent="." unique_id=458391454]
+modulate = Color(0.9894896, 0.30773258, 0.45540947, 1)
+self_modulate = Color(0.9760749, 0.39421013, 0.6146946, 1)
+offset_right = 250.0
+offset_bottom = 45.0
+
+[node name="hearts" type="Node2D" parent="Panel" unique_id=1635034459]
+
+[node name="Control" type="Control" parent="Panel/hearts" unique_id=536510779]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 23.0
+offset_top = 35.0
+offset_right = 23.0
+offset_bottom = 57.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel/hearts/Control" unique_id=643390082]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 51.0
+offset_bottom = 22.0
+
+[node name="heart#1" type="AnimatedSprite2D" parent="Panel/hearts/Control/HBoxContainer" unique_id=1239741263]
+position = Vector2(-8.5, -14.5)
+scale = Vector2(1.21875, 1.28125)
+sprite_frames = SubResource("SpriteFrames_620fh")
+animation = &"idle"
+frame_progress = 0.54889387
+
+[node name="heart#2" type="AnimatedSprite2D" parent="Panel/hearts/Control/HBoxContainer" unique_id=1405195862]
+position = Vector2(24, -13)
+scale = Vector2(1.25, 1.3125)
+sprite_frames = SubResource("SpriteFrames_620fh")
+animation = &"idle"
+frame_progress = 0.30022565
+
+[node name="heart#3" type="AnimatedSprite2D" parent="Panel/hearts/Control/HBoxContainer" unique_id=835120595]
+position = Vector2(58, -13)
+scale = Vector2(1.25, 1.28125)
+sprite_frames = SubResource("SpriteFrames_620fh")
+animation = &"idle"
+frame_progress = 0.9431706
+
+[node name="heart#4" type="AnimatedSprite2D" parent="Panel/hearts/Control/HBoxContainer" unique_id=878614380]
+position = Vector2(92, -14)
+scale = Vector2(1.21875, 1.21875)
+sprite_frames = SubResource("SpriteFrames_620fh")
+animation = &"idle"
+frame_progress = 0.5575908
+
+[node name="heart#5" type="AnimatedSprite2D" parent="Panel/hearts/Control/HBoxContainer" unique_id=1796760903]
+position = Vector2(126, -15)
+scale = Vector2(1.28125, 1.25)
+sprite_frames = SubResource("SpriteFrames_620fh")
+animation = &"idle"
+frame_progress = 0.19961515
+
+[node name="Label" type="Label" parent="Panel/hearts/Control" unique_id=1448037267]
+layout_mode = 0
+offset_left = 156.21938
+offset_top = -30.795021
+offset_right = 252.21938
+offset_bottom = 4.204979
+theme_override_font_sizes/font_size = 25
+text = "100.0"
+vertical_alignment = 1
+script = ExtResource("3_yev5y")

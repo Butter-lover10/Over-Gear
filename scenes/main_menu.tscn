@@ -1,0 +1,237 @@
+[gd_scene format=3 uid="uid://d28ewgtnjcgss"]
+
+[ext_resource type="Script" uid="uid://d1s6p5w86cq27" path="res://scripts/main_menu.gd" id="1_l6cm7"]
+[ext_resource type="Script" uid="uid://chmq2leqh8v6e" path="res://scripts/full_screen.gd" id="2_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://djma2r35aqhjp" path="res://assets/title.png" id="3_bqqt6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vue75"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.19215687, 0.019607844, 0.11764706, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6cm7"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.19215687, 0.019607844, 0.11764706, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxnf"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.12156863, 0.019607844, 0.0627451, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13qdw"]
+atlas = ExtResource("3_bqqt6")
+region = Rect2(0, 256, 464, 64)
+
+[node name="Main menu" type="Control" unique_id=1544044090]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_l6cm7")
+
+[node name="add screenshot form game here" type="Panel" parent="." unique_id=695243800]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Main buttons" type="VBoxContainer" parent="." unique_id=351889834]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -257.0
+offset_top = -79.0
+offset_right = 257.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Start" type="Button" parent="Main buttons" unique_id=1877479918]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_focus_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_pressed_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_hover_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Start Game"
+
+[node name="Options" type="Button" parent="Main buttons" unique_id=1826482562]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_focus_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_pressed_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_hover_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Options"
+
+[node name="Quit" type="Button" parent="Main buttons" unique_id=1197092863]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8331515, 0.2401999, 0.4116423, 1)
+theme_override_colors/font_focus_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_pressed_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_hover_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Quit"
+
+[node name="best time" type="Button" parent="." unique_id=1945333120]
+layout_mode = 0
+offset_left = 321.0
+offset_top = 427.0
+offset_right = 835.0
+offset_bottom = 477.0
+theme_override_colors/font_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_focus_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_pressed_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_hover_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Best time:"
+
+[node name="Label" type="Label" parent="best time" unique_id=575992735]
+layout_mode = 0
+offset_left = 333.0
+offset_top = 17.0
+offset_right = 429.0
+offset_bottom = 49.0
+text = "N/A"
+
+[node name="Hidden options" type="VBoxContainer" parent="." unique_id=1215700160]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Boss_survival" type="Button" parent="Hidden options" unique_id=1942538063]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8331515, 0.2401999, 0.4116423, 1)
+theme_override_colors/font_focus_color = Color(0.8331515, 0.2401999, 0.4116423, 1)
+theme_override_colors/font_pressed_color = Color(0.8331515, 0.2401999, 0.4116423, 1)
+theme_override_colors/font_hover_color = Color(0.8331515, 0.2401999, 0.4116423, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Boss fight challenge"
+
+[node name="settings" type="Panel" parent="." unique_id=472896416]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -348.0
+offset_top = -161.5
+offset_right = 348.0
+offset_bottom = 161.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="settings" unique_id=1144819976]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -45.5
+offset_right = 45.5
+offset_bottom = 35.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 25
+text = "options"
+
+[node name="back" type="Button" parent="settings" unique_id=1310681323]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -77.0
+offset_top = -50.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_focus_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_pressed_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_colors/font_hover_color = Color(0.8352941, 0.23529412, 0.41568628, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_vue75")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
+text = "Back"
+
+[node name="Fullscreen" type="CheckButton" parent="settings" unique_id=1369107876]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -78.75
+offset_top = -16.75
+offset_right = 78.75
+offset_bottom = 16.75
+grow_horizontal = 2
+grow_vertical = 2
+text = "Fullscreen"
+script = ExtResource("2_ekxnf")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1612235352]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -232.0
+offset_right = 232.0
+offset_bottom = 64.0
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 100)
+offset_transform_scale = Vector2(1.5, 1.5)
+texture = SubResource("AtlasTexture_13qdw")
+
+[connection signal="pressed" from="Main buttons/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Main buttons/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="Main buttons/Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Hidden options/Boss_survival" to="." method="_on_boss_survival_pressed"]
+[connection signal="pressed" from="settings/back" to="." method="_on_back_pressed"]
+[connection signal="toggled" from="settings/Fullscreen" to="settings/Fullscreen" method="_on_toggled"]
